@@ -15,7 +15,7 @@ body {
   align-items: center;
 }
 
-#game {
+#board {
   border: 2px solid #db2a2a;
   background-color: #c992a1;
   background: #70c5ce url(flappybirdbg.png) no-repeat center center;
